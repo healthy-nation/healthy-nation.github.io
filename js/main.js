@@ -81,6 +81,20 @@
 
   safe(initMetrika);
 
+  safe(function () {
+    var box = doc.getElementById('cookieNotice');
+    var ok = doc.getElementById('cookieOk');
+    if (!box || !ok) return;
+    var seen = false;
+    try { seen = window.localStorage.getItem('cookieNoticeSeen') === '1'; } catch (err) {}
+    if (seen) return;
+    box.hidden = false;
+    ok.addEventListener('click', function () {
+      box.hidden = true;
+      try { window.localStorage.setItem('cookieNoticeSeen', '1'); } catch (err) {}
+    });
+  });
+
   doc.addEventListener('click', function (event) {
     var target = event.target;
     if (!target || !target.closest) return;
