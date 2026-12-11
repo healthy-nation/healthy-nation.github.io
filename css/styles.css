@@ -378,3 +378,9 @@ body.is-locked{overflow:hidden}
 }
 a,button,.btn,.more{touch-action:manipulation}
 @media (max-width:959.98px){.contact-widget{bottom:calc(84px + env(safe-area-inset-bottom))}}
+
+.cookie{position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:150;display:flex;align-items:center;gap:16px;max-width:760px;margin:0 auto;padding:14px 16px 14px 22px;border-radius:var(--radius);border:1px solid rgba(160,255,206,.28);background:rgba(8,30,20,.97);box-shadow:0 20px 60px rgba(0,0,0,.55);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.cookie[hidden]{display:none}
+.cookie__text{margin:0;flex:1;font-size:.84rem;line-height:1.5;color:var(--text)}
+.cookie .btn{flex:none}
+@media (max-width:599.98px){.cookie{flex-direction:column;align-items:stretch;gap:12px;padding:16px}.cookie .btn{width:100%}}
