@@ -12,8 +12,7 @@
     return base;
   })({
     checkoutUrl: '',
-    price: 4990,
-    oldPrice: 9900,
+    price: 9990,
     currency: '₽',
     metrikaId: 0
   }, window.LANDING_CONFIG || {});
@@ -120,7 +119,6 @@
     var detail = {
       source: source,
       price: config.price,
-      oldPrice: config.oldPrice,
       currency: config.currency,
       checkoutUrl: config.checkoutUrl
     };
